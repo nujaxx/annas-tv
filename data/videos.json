@@ -1,21 +1,41 @@
 {
-  "updatedAt": "2026-11-28T08:38:55.986534+00:00",
+  "updatedAt": "2026-11-29T08:15:42.663747+00:00",
   "note": "อัปเดตอัตโนมัติโดย GitHub Actions",
   "videos": [
     {
+      "id": "IqcC5C57dMg",
+      "title": "🔴 Live สวรรค์ในบ้าน 29.11.69  อ.อับดุลอาซีซ ขำเจริญ  ครู อิมรอน มูฮำหมัด",
+      "date": "2026-11-29T04:45:36+00:00"
+    },
+    {
       "id": "l4TCORZDYy8",
-      "title": "🔴 Live นานาสาระในอิสลาม 28.11.69  อ.หะดีส บุญมาเลิศ",
-      "date": "2026-11-28T08:02:55+00:00"
+      "title": "🔴 Live: Annas, For Annas 11/28/26",
+      "date": "2026-11-29T02:24:19+00:00"
+    },
+    {
+      "id": "9TJsgwJ09NE",
+      "title": "🔴Live หนึ่งอักษรสิบความดี 29.11.69 อ.ฮาริษ  มังเดชะ",
+      "date": "2026-11-28T23:23:14+00:00"
+    },
+    {
+      "id": "5VnQ4EAJZhw",
+      "title": "🔴Live หนึ่งอักษรสิบความดี 29.11.69 อ.ฮาริษ  มังเดชะ",
+      "date": "2026-11-28T14:00:27+00:00"
     },
     {
       "id": "7CGAy16edeU",
-      "title": "🔴 Live ศาสนบัญญัติ 28.11.69  อ.อับดุลลาตีฟ ตำราเรียง  ครู อิมรอน มูฮำหมัด",
-      "date": "2026-11-28T06:59:35+00:00"
+      "title": "🔴 Live Religious Ordinances 11/28/26 - Ustadh Abdullatif Tamrariang, Teacher Imron Muhammad",
+      "date": "2026-11-28T20:04:33+00:00"
     },
     {
       "id": "0dQ0PdumTBg",
-      "title": "🔴 Live มาใคร่ครวญกุรอานกันเถิด 28.11.69อ.บาซิ้ล สุขถาวร",
-      "date": "2026-11-28T01:04:19+00:00"
+      "title": "🔴 Live Let's reflect on the Quran 11/28/26 Ustadh Basil Sukthaworn",
+      "date": "2026-11-28T17:12:44+00:00"
+    },
+    {
+      "id": "bg-VBDtA6RM",
+      "title": "🔴 Live: The Reasons Behind the Revelation of the Quran, 11/28/26, with Ustadh Mubarak Mahamad-so-...",
+      "date": "2026-11-28T13:26:28+00:00"
     },
     {
       "id": "31ENYZ3wG-U",
@@ -23,19 +43,9 @@
       "date": "2026-11-28T03:15:03+00:00"
     },
     {
-      "id": "bg-VBDtA6RM",
-      "title": "🔴 Live มูลเหตุแห่งการประทานอัลกุรอาน 28.11.69อ.มุบาร็อก  มะหะหมัดซอเเละ ครู อิมรอน มูฮำหมัด",
-      "date": "2026-11-27T23:21:51+00:00"
-    },
-    {
       "id": "psi7b_WhV08",
       "title": "🔴 Live: Etiquette from the Heavens 11/27/26 - Ustadh Yafar Ruenpitak and Kru Hasman Amini",
       "date": "2026-11-27T23:21:12+00:00"
-    },
-    {
-      "id": "TunO-ofkNh0",
-      "title": "🔴Live หนึ่งอักษรสิบความดี 28.11.69 อ.ฮาริษ  มังเดชะ",
-      "date": "2026-11-27T14:39:30+00:00"
     },
     {
       "id": "h1_eJ6nZSKs",
@@ -66,16 +76,6 @@
       "id": "AaBdU13EaFE",
       "title": "🔴 Live: The Aging World 11/26/26 - Ustadh Bukhari Hemheem",
       "date": "2026-11-26T17:45:03+00:00"
-    },
-    {
-      "id": "qmXfFwQemYQ",
-      "title": "🔴 Live: Truth 11/26/26 A. Abideen Hadson, Kru Firdaus Kasem",
-      "date": "2026-11-26T13:39:32+00:00"
-    },
-    {
-      "id": "dt8ujnnyWtA",
-      "title": "🔴 Live Al-Manhaj 11/25/2026 Ustadz Yafar Ruenpitak, Kru Hasman Amini",
-      "date": "2026-11-26T02:43:34+00:00"
     }
   ]
 }
