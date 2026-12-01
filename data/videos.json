@@ -1,26 +1,56 @@
 {
-  "updatedAt": "2026-11-30T09:23:45.384870+00:00",
+  "updatedAt": "2026-12-01T16:58:14.043281+00:00",
   "note": "อัปเดตอัตโนมัติโดย GitHub Actions",
   "videos": [
     {
+      "id": "cnWbHjv6Fas",
+      "title": "🔴Live หนึ่งอักษรสิบความดี 02.12.69 อ.ฮาริษ  มังเดชะ",
+      "date": "2026-12-01T14:36:10+00:00"
+    },
+    {
+      "id": "7meGvP5fmgc",
+      "title": "🔴 Live ที่นี่อันนาสเพื่ออันนาส  01.12.69",
+      "date": "2026-12-01T13:01:25+00:00"
+    },
+    {
+      "id": "Tjc4B_3yh-8",
+      "title": "🔴 Live: The Truth 01/12/2026 - Ustadh Abdul Aziz Hassan, Kru Firdaus Kasem",
+      "date": "2026-12-01T13:23:32+00:00"
+    },
+    {
+      "id": "QbehkOGcFU0",
+      "title": "🔴 Live fisara 01.12.69",
+      "date": "2026-12-01T10:50:14+00:00"
+    },
+    {
+      "id": "9VSzfYRvFoE",
+      "title": "🔴 Live หัวใจที่สงบ 01.12.69 อ.ยาซีน สลักเพชร",
+      "date": "2026-12-01T09:40:58+00:00"
+    },
+    {
+      "id": "eS4je-gW3Pc",
+      "title": "🔴 Live ศาสตร์แห่งวจนะท่านนบี 01.12.69 อ.ยะฟัร รื่นพิทักษ์",
+      "date": "2026-12-01T08:24:23+00:00"
+    },
+    {
+      "id": "yiBwGxKfz5U",
+      "title": "🔴 Live วันละหะดีษ  01.12.69 อ.รอกิ๊บ  ประดับญาติ",
+      "date": "2026-12-01T03:52:09+00:00"
+    },
+    {
       "id": "9ZmeQWofJAc",
-      "title": "🔴 Live บรรยายประจำเดือนอันนาสทีวี   30.11.69",
-      "date": "2026-11-30T04:09:54+00:00"
+      "title": "🔴 Monthly Lecture Live on Annas TV 11/30/26",
+      "date": "2026-11-30T22:50:54+00:00"
+    },
+    {
+      "id": "8l-bTvYgEHg",
+      "title": "🔴 Live: The Truth 11/30/2026 - Ar-Abedeen Hadson & Kru Firdaus Kasem",
+      "date": "2026-11-30T13:38:29+00:00"
     },
     {
       "id": "pFUjyv0LWkM",
       "title": "🔴 Live Here An-Nas for An-Nas 11/29/26",
       "date": "2026-11-30T02:50:51+00:00"
-    },
-    {
-      "id": "8l-bTvYgEHg",
-      "title": "🔴 Live สัจธรรม 30.11.69 อ.อาบีดีน ฮัดซัน ครูฟิรดาวซฺ กาเซ็ม",
-      "date": "2026-11-29T23:29:55+00:00"
-    },
-    {
-      "id": "gzslYIlNqRw",
-      "title": "🔴Live หนึ่งอักษรสิบความดี 30.11.69 อ.ฮาริษ  มังเดชะ",
-      "date": "2026-11-29T14:28:01+00:00"
     },
     {
       "id": "lD78cygH8aY",
@@ -46,36 +76,6 @@
       "id": "7CGAy16edeU",
       "title": "🔴 Live Religious Ordinances 11/28/26 - Ustadh Abdullatif Tamrariang, Teacher Imron Muhammad",
       "date": "2026-11-28T20:04:33+00:00"
-    },
-    {
-      "id": "0dQ0PdumTBg",
-      "title": "🔴 Live Let's reflect on the Quran 11/28/26 Ustadh Basil Sukthaworn",
-      "date": "2026-11-28T17:12:44+00:00"
-    },
-    {
-      "id": "bg-VBDtA6RM",
-      "title": "🔴 Live: The Reasons Behind the Revelation of the Quran, 11/28/26, with Ustadh Mubarak Mahamad-so-...",
-      "date": "2026-11-28T13:26:28+00:00"
-    },
-    {
-      "id": "31ENYZ3wG-U",
-      "title": "🔴 Live Here at Annas, for Annas 11/27/26",
-      "date": "2026-11-28T03:15:03+00:00"
-    },
-    {
-      "id": "psi7b_WhV08",
-      "title": "🔴 Live: Etiquette from the Heavens 11/27/26 - Ustadh Yafar Ruenpitak and Kru Hasman Amini",
-      "date": "2026-11-27T23:21:12+00:00"
-    },
-    {
-      "id": "h1_eJ6nZSKs",
-      "title": "🔴 Live: Radiance of Knowledge 11/27/26 - Ustadh Hadis Bunmalert and Ustadh Bukhari Hemheem",
-      "date": "2026-11-27T20:28:24+00:00"
-    },
-    {
-      "id": "jHlkMm6YhWM",
-      "title": "🔴 Live here at Unnas for Unnas 11/26/26",
-      "date": "2026-11-27T11:59:35+00:00"
     }
   ]
 }
