@@ -1,21 +1,56 @@
 {
-  "updatedAt": "2026-12-05T08:44:12.492193+00:00",
+  "updatedAt": "2026-12-06T08:29:36.107288+00:00",
   "note": "อัปเดตอัตโนมัติโดย GitHub Actions",
   "videos": [
     {
+      "id": "5XwIQMz86qo",
+      "title": "🔴 Live ศาสนบัญญัติ 06.12.69 อ.อับดุลลาตีฟ ตำราเรียง ครู อิมรอน มูฮำหมัด",
+      "date": "2026-12-06T08:24:56+00:00"
+    },
+    {
+      "id": "fIvzjlQvmA0",
+      "title": "🔴 Live สวรรค์ในบ้าน 06.12.69  อ.อับดุลอาซีซ ขำเจริญ",
+      "date": "2026-12-06T06:52:22+00:00"
+    },
+    {
+      "id": "v7HZYL8q6NI",
+      "title": "🔴Live One Letter, Ten Good Deeds 06/12/26 Ustadh Haris Mangdecha",
+      "date": "2026-12-06T02:53:58+00:00"
+    },
+    {
+      "id": "Kj_LVZfpGn8",
+      "title": "A child's bird has died...",
+      "date": "2026-12-06T01:53:01+00:00"
+    },
+    {
+      "id": "435Yv4g2eJY",
+      "title": "🔴 Live เขาเล่าว่า..... 06.12.69 อ.นาเดร  ลามอ  ครู อิมรอน มูฮำหมัด",
+      "date": "2026-12-05T23:23:08+00:00"
+    },
+    {
+      "id": "B1hoknI8Glw",
+      "title": "🔴Live หนึ่งอักษรสิบความดี 06.12.69 อ.ฮาริษ  มังเดชะ",
+      "date": "2026-12-05T14:09:38+00:00"
+    },
+    {
       "id": "G1BNr98Q7JI",
-      "title": "🔴 Live ที่นี่อันนาสเพื่ออันนาส  05.12.69",
-      "date": "2026-12-05T08:29:16+00:00"
+      "title": "🔴 Live: Here for Annas, By Annas 05/12/26",
+      "date": "2026-12-05T23:17:52+00:00"
     },
     {
       "id": "FmkuvcCSdy8",
-      "title": "🔴 Live ศาสนบัญญัติ 05.12.69 อ.อับดุลลาตีฟ ตำราเรียง ครู อิมรอน มูฮำหมัด",
-      "date": "2026-12-05T05:17:02+00:00"
+      "title": "🔴 Live: Islamic Rulings, 05/12/2026, Ajarn Abdullatif Tamrariang, Teacher Imran Muhammad",
+      "date": "2026-12-05T20:31:39+00:00"
     },
     {
       "id": "WE0SUr3IjpY",
-      "title": "🔴 Live มาใคร่ครวญกุรอานกันเถิด 05.12.69 อ.บาซิ้ล สุขถาวร",
-      "date": "2026-12-05T01:04:10+00:00"
+      "title": "🔴 Live: Reflections on the Quran - 05/12/26 - Ustaz Basil Sukthaworn",
+      "date": "2026-12-05T17:28:13+00:00"
+    },
+    {
+      "id": "b90k2W63J2c",
+      "title": "🔴 Live: The Occasion of the Revelation of the Quran, 12/05/26, Ajarn Mubarak Mahamadsoleh and Kru...",
+      "date": "2026-12-05T13:27:28+00:00"
     },
     {
       "id": "UAHnEPAuNhk",
@@ -23,18 +58,8 @@
       "date": "2026-12-05T02:05:49+00:00"
     },
     {
-      "id": "b90k2W63J2c",
-      "title": "🔴 Live มูลเหตุแห่งการประทานอัลกุรอาน 05.12.69 อ.มุบาร็อก  มะหะหมัดซอเเละ ครู อิมรอน มูฮำหมัด",
-      "date": "2026-12-05T00:13:25+00:00"
-    },
-    {
-      "id": "Bom7q2fivzQ",
-      "title": "🔴Live หนึ่งอักษรสิบความดี 05.12.69 อ.ฮาริษ  มังเดชะ",
-      "date": "2026-12-04T14:05:19+00:00"
-    },
-    {
       "id": "k6ZNVsM3Nus",
-      "title": "🔴 Live ที่นี่อันนาสเพื่ออันนาส  04.12.69",
+      "title": "🔴 Live: An-Nas for An-Nas 12/04/26",
       "date": "2026-12-04T23:16:02+00:00"
     },
     {
@@ -51,31 +76,6 @@
       "id": "3jISVNZ3PNE",
       "title": "🔴 Live: Here at Annas, for Annas 12/04/26",
       "date": "2026-12-04T12:02:42+00:00"
-    },
-    {
-      "id": "bzaUG6tvz_k",
-      "title": "🔴 Live: An-Nas for An-Nas 12/03/26",
-      "date": "2026-12-04T03:13:30+00:00"
-    },
-    {
-      "id": "tLKsNLm-er8",
-      "title": "🔴 Live ที่นี่อันนาสเพื่ออันนาส  03.12.69",
-      "date": "2026-12-04T00:08:25+00:00"
-    },
-    {
-      "id": "7gFqlapENnY",
-      "title": "🔴 Live Here at Annas, for Annas 03/12/26",
-      "date": "2026-12-03T20:27:14+00:00"
-    },
-    {
-      "id": "5wcTR1RDcn0",
-      "title": "🔴 Live: The World of Aging 03/12/26 Ustadh Bukhari Hemheem",
-      "date": "2026-12-03T17:53:53+00:00"
-    },
-    {
-      "id": "DuhK0MXEMgA",
-      "title": "🔴 Live: Here at Annas, for Annas 02/12/26",
-      "date": "2026-12-03T02:26:25+00:00"
     }
   ]
 }
