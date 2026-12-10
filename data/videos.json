@@ -1,36 +1,61 @@
 {
-  "updatedAt": "2026-12-09T12:17:21.122654+00:00",
+  "updatedAt": "2026-12-10T14:59:34.108114+00:00",
   "note": "อัปเดตอัตโนมัติโดย GitHub Actions",
   "videos": [
+    {
+      "id": "yC2YNXPiVXE",
+      "title": "🔴 Live ที่นี่อันนาสเพื่ออันนาส  10.12.69",
+      "date": "2026-12-10T13:13:43+00:00"
+    },
+    {
+      "id": "VB2PxDxX9Gg",
+      "title": "🔴 Live ที่นี่อันนาสเพื่ออันนาส  10.12.69",
+      "date": "2026-12-10T08:24:04+00:00"
+    },
+    {
+      "id": "2n0KRogE7Cw",
+      "title": "Dua when visiting the graveyard",
+      "date": "2026-12-10T12:00:04+00:00"
+    },
+    {
+      "id": "AxlmcwSADO0",
+      "title": "🔴 Live ซุนนะห์น่ารู้  10.12.69 อ.หะดีส บุญมาเลิศ",
+      "date": "2026-12-10T05:28:19+00:00"
+    },
+    {
+      "id": "sHD8pwMI9Ug",
+      "title": "🔴 Live โลกชรา 10.12.69   อ.บุคอรี  เหมฮีม",
+      "date": "2026-12-09T23:31:19+00:00"
+    },
+    {
+      "id": "LYsyZLg6Q6Y",
+      "title": "🔴 Live Al-Manhaj 12/09/26 Ustadz Yafar Ruenphitak, Teacher Hasman Amini",
+      "date": "2026-12-10T03:01:53+00:00"
+    },
+    {
+      "id": "PjWg92pYPZ4",
+      "title": "🔴 Live Library 12/09/2026 Ustadh Hadees Bunmalert",
+      "date": "2026-12-09T23:12:00+00:00"
+    },
+    {
+      "id": "bjx96mRrBK0",
+      "title": "🔴 Live: Articles of Faith, 09/12/26, Ustadh Hadees Boonmalert",
+      "date": "2026-12-09T20:27:00+00:00"
+    },
+    {
+      "id": "Y8eQ1xevZkQ",
+      "title": "🔴 Live: A Hadith a Day - 09/12/25 - Ustadh Bukhari Hemheem",
+      "date": "2026-12-09T18:29:39+00:00"
+    },
+    {
+      "id": "WnTfxkllUWQ",
+      "title": "🔴 Live: The Reasons for the Revelation of the Quran 09/12/2026, Ustadh Mubarak Muhammad Saleh",
+      "date": "2026-12-09T13:19:26+00:00"
+    },
     {
       "id": "TaAfhg5bh4Y",
       "title": "Drowning is martyrdom, but suicide is a major sin",
       "date": "2026-12-09T12:00:14+00:00"
-    },
-    {
-      "id": "LYsyZLg6Q6Y",
-      "title": "🔴 Live อัลมันฮัจญ์ 09.12.69 อ.ยะฟัร รื่นพิทักษ์ ครูฮัสมัน อะมีนี",
-      "date": "2026-12-09T11:01:01+00:00"
-    },
-    {
-      "id": "PjWg92pYPZ4",
-      "title": "🔴 Live ห้องสมุด 09.12.69 อ.หะดีส  บุญมาเลิศ",
-      "date": "2026-12-09T08:30:49+00:00"
-    },
-    {
-      "id": "bjx96mRrBK0",
-      "title": "🔴 Live หลักศรัทธา 09.12.69 อ.หะดีส บุญมาเลิศ",
-      "date": "2026-12-09T05:32:33+00:00"
-    },
-    {
-      "id": "Y8eQ1xevZkQ",
-      "title": "🔴 Live วันละหะดีษ  09.12.69อ.บุคอรี  เหมฮีม",
-      "date": "2026-12-09T01:08:39+00:00"
-    },
-    {
-      "id": "WnTfxkllUWQ",
-      "title": "🔴 Live มูลเหตุแห่งการประทานอัลกุรอาน 09.12.69 อ.มุบาร็อก  มะหะหมัดซอเเละ",
-      "date": "2026-12-08T23:23:57+00:00"
     },
     {
       "id": "pilkZsf1pMU",
@@ -51,31 +76,6 @@
       "id": "DanndCMZMYg",
       "title": "🔴 Live Truth 12/08/2026 Ustadh Abidin Hassan, Teacher of Firdaus Qassem",
       "date": "2026-12-08T14:13:42+00:00"
-    },
-    {
-      "id": "78ntkpOWIBI",
-      "title": "Burying the deceased at home versus at the cemetery",
-      "date": "2026-12-08T12:00:19+00:00"
-    },
-    {
-      "id": "R8qryuoOIHo",
-      "title": "🔴 Live: My Path, The Islamic Way 07/12/2026 Ustadh Yafar Ruenpitak, Kru Hasman Amini",
-      "date": "2026-12-08T02:56:02+00:00"
-    },
-    {
-      "id": "H4njItVRCc0",
-      "title": "🔴 Live: One Hadith a Day - 07/12/26 - Ustaz Bukhari Hemheem",
-      "date": "2026-12-07T18:23:51+00:00"
-    },
-    {
-      "id": "e6hRMZNXZAs",
-      "title": "🔴 Live: The Truth 12/07/2040 - Ustaz Abideen Hadson & Kru Firdaus",
-      "date": "2026-12-07T13:14:44+00:00"
-    },
-    {
-      "id": "gyZZge_AD_o",
-      "title": "Faith in Times of Pandemic, but Prevention is Essential",
-      "date": "2026-12-07T12:00:26+00:00"
     }
   ]
 }
