@@ -1,36 +1,56 @@
 {
-  "updatedAt": "2026-12-12T15:18:55.518037+00:00",
+  "updatedAt": "2026-12-13T14:05:26.776872+00:00",
   "note": "อัปเดตอัตโนมัติโดย GitHub Actions",
   "videos": [
     {
+      "id": "aQ9p7xGsL9k",
+      "title": "🔴 Live โรงเรียนสลัฟ 12.12.69 อ.ยะฟัร รื่นพิทักษ์",
+      "date": "2026-12-13T11:31:55+00:00"
+    },
+    {
       "id": "NcQMJqaLUQw",
-      "title": "🔴Live หนึ่งอักษรสิบความดี 13.12.69 อ.ฮาริษ  มังเดชะ",
-      "date": "2026-12-12T13:59:52+00:00"
+      "title": "🔴 Live เขาเล่าว่า..... 13.12.69 อ.นาเดร  ลามอ",
+      "date": "2026-12-13T13:10:48+00:00"
+    },
+    {
+      "id": "ULe_02TEdGI",
+      "title": "clip04 Ar-Raouf Ar-Raheem",
+      "date": "2026-12-13T12:00:07+00:00"
+    },
+    {
+      "id": "9Z_ynVvyedI",
+      "title": "🔴 Live ศาสนบัญญัติ 13.12.69 อ.อับดุลลาตีฟ ตำราเรียง ครู อิมรอน มูฮำหมัด",
+      "date": "2026-12-13T09:25:47+00:00"
+    },
+    {
+      "id": "x7dO8tOOyaM",
+      "title": "🔴 Live สวรรค์ในบ้าน 12.12.69 อ.อับดุลอาซีซ ขำเจริญ ครู อิมรอน มูฮำหมัด",
+      "date": "2026-12-13T07:08:30+00:00"
     },
     {
       "id": "u6QuTmd2s68",
-      "title": "🔴 Live ถอดบทเรียนประวัติศาสตร์ 12.12.69 อ.หะดีส  บุญมาเลิศ ครู อิมรอน มูฮำหมัด",
-      "date": "2026-12-12T08:31:59+00:00"
+      "title": "🔴 Live: Deciphering History Lessons 12/12/69 with Ajarn Hadees Boonmalert and Kru Imran Muhammad",
+      "date": "2026-12-13T02:28:14+00:00"
+    },
+    {
+      "id": "sTDU08DsIWE",
+      "title": "🔴 Live: Islamic Jurisprudence 12/12/2026 - Ustaz Abdullateef Tamrariang & Kru Imron Muhammad",
+      "date": "2026-12-12T21:02:50+00:00"
+    },
+    {
+      "id": "ugqmIOzA0zs",
+      "title": "🔴 Live Let's Contemplate the Quran 12/12/26 A. Basil Sukthaworn",
+      "date": "2026-12-12T18:50:46+00:00"
     },
     {
       "id": "HNO0Z_v7TJg",
-      "title": "🔴 Live มูลเหตุแห่งการประทานอัลกุรอาน 12.12.69 อ.มุบาร็อก  มะหะหมัดซอเเละ ครู อิมรอน มูฮำหมัด",
+      "title": "🔴 Live: The Origins of the Quranic Revelation 12/12/26 | Ustaz Mubarak Mahamadsoleh & Kru Imran M...",
       "date": "2026-12-12T13:08:07+00:00"
     },
     {
       "id": "MBicaW6AxJE",
       "title": "clip03 Da'ees must have compassion",
       "date": "2026-12-12T12:00:08+00:00"
-    },
-    {
-      "id": "sTDU08DsIWE",
-      "title": "🔴 Live ศาสนบัญญัติ 12.12.69 อ.อับดุลลาตีฟ ตำราเรียง ครู อิมรอน มูฮำหมัด",
-      "date": "2026-12-12T07:08:49+00:00"
-    },
-    {
-      "id": "ugqmIOzA0zs",
-      "title": "🔴 Live มาใคร่ครวญกุรอานกันเถิด 12.12.69 อ.บาซิ้ล สุขถาวร",
-      "date": "2026-12-12T01:08:07+00:00"
     },
     {
       "id": "egN13kIblXI",
@@ -56,26 +76,6 @@
       "id": "bOb9SYzfa0E",
       "title": "Don't Give Up When Caring for Sick Parents",
       "date": "2026-12-11T12:00:02+00:00"
-    },
-    {
-      "id": "yC2YNXPiVXE",
-      "title": "🔴 Live: Here at Annas, for Annas 10/12/2026",
-      "date": "2026-12-11T02:41:40+00:00"
-    },
-    {
-      "id": "VB2PxDxX9Gg",
-      "title": "🔴 Live Here at Anass for Anass 10/12/26",
-      "date": "2026-12-11T00:08:49+00:00"
-    },
-    {
-      "id": "AxlmcwSADO0",
-      "title": "🔴 Live: Sunnah You Should Know 10/12/2026 - Ajarn Hadees Boonmalert",
-      "date": "2026-12-10T20:33:09+00:00"
-    },
-    {
-      "id": "sHD8pwMI9Ug",
-      "title": "🔴 Live: The World of Aging 10/12/2026 - Ajarn Bukharee Hemheem",
-      "date": "2026-12-10T20:14:17+00:00"
     }
   ]
 }
