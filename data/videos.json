@@ -1,31 +1,71 @@
 {
-  "updatedAt": "2026-12-13T14:05:26.776872+00:00",
+  "updatedAt": "2026-12-14T15:12:43.367090+00:00",
   "note": "อัปเดตอัตโนมัติโดย GitHub Actions",
   "videos": [
     {
+      "id": "HcI9FiR4Q9E",
+      "title": "🔴Live หนึ่งอักษรสิบความดี 15.12.69 อ.ฮาริษ  มังเดชะ",
+      "date": "2026-12-14T14:42:20+00:00"
+    },
+    {
+      "id": "vI8GVMs7mWs",
+      "title": "🔴Live หนึ่งอักษรสิบความดี 15.12.69 อ.ฮาริษ  มังเดชะ",
+      "date": "2026-12-14T13:12:13+00:00"
+    },
+    {
+      "id": "zK4N3QKu3Dg",
+      "title": "🔴 Live วันละหะดีษ  14.12.69อ.บุคอรี  เหมฮีม",
+      "date": "2026-12-14T14:28:01+00:00"
+    },
+    {
+      "id": "PEHIUeHhuCM",
+      "title": "clip05 Kindness Begins at Home",
+      "date": "2026-12-14T12:00:37+00:00"
+    },
+    {
+      "id": "4HYI9ij_yv0",
+      "title": "Why Do We Still Need to Study Tawhid?",
+      "date": "2026-12-14T11:00:23+00:00"
+    },
+    {
+      "id": "bT0uJhrS3KY",
+      "title": "🔴 Live วันละหะดีษ  14.12.69อ.บุคอรี  เหมฮีม",
+      "date": "2026-12-14T05:05:27+00:00"
+    },
+    {
+      "id": "mjlzG3bC99g",
+      "title": "🔴 Live วันละหะดีษ  14.12.69อ.บุคอรี  เหมฮีม",
+      "date": "2026-12-14T01:00:39+00:00"
+    },
+    {
       "id": "aQ9p7xGsL9k",
       "title": "🔴 Live โรงเรียนสลัฟ 12.12.69 อ.ยะฟัร รื่นพิทักษ์",
-      "date": "2026-12-13T11:31:55+00:00"
+      "date": "2026-12-14T03:09:35+00:00"
+    },
+    {
+      "id": "6_t3RDpUW3E",
+      "title": "🔴Live หนึ่งอักษรสิบความดี 14.12.69 อ.ฮาริษ  มังเดชะ",
+      "date": "2026-12-13T14:37:50+00:00"
+    },
+    {
+      "id": "9Z_ynVvyedI",
+      "title": "🔴 Live: Islamic Jurisprudence 12/13/26 Master Abdullatif Tamrariang, Teacher Imron Muhammad",
+      "date": "2026-12-13T23:01:31+00:00"
+    },
+    {
+      "id": "x7dO8tOOyaM",
+      "title": "🔴 Live: Heaven at Home 12/12/26 (B.E.) - Ustadz Abdul Aziz Khamcharoen & Kru Imran Muhammad",
+      "date": "2026-12-13T20:29:27+00:00"
     },
     {
       "id": "NcQMJqaLUQw",
-      "title": "🔴 Live เขาเล่าว่า..... 13.12.69 อ.นาเดร  ลามอ",
+      "title": "🔴 Live: They say that..... 12/13/2026 A. Nadre Lamo",
       "date": "2026-12-13T13:10:48+00:00"
     },
     {
       "id": "ULe_02TEdGI",
       "title": "clip04 Ar-Raouf Ar-Raheem",
       "date": "2026-12-13T12:00:07+00:00"
-    },
-    {
-      "id": "9Z_ynVvyedI",
-      "title": "🔴 Live ศาสนบัญญัติ 13.12.69 อ.อับดุลลาตีฟ ตำราเรียง ครู อิมรอน มูฮำหมัด",
-      "date": "2026-12-13T09:25:47+00:00"
-    },
-    {
-      "id": "x7dO8tOOyaM",
-      "title": "🔴 Live สวรรค์ในบ้าน 12.12.69 อ.อับดุลอาซีซ ขำเจริญ ครู อิมรอน มูฮำหมัด",
-      "date": "2026-12-13T07:08:30+00:00"
     },
     {
       "id": "u6QuTmd2s68",
@@ -36,46 +76,6 @@
       "id": "sTDU08DsIWE",
       "title": "🔴 Live: Islamic Jurisprudence 12/12/2026 - Ustaz Abdullateef Tamrariang & Kru Imron Muhammad",
       "date": "2026-12-12T21:02:50+00:00"
-    },
-    {
-      "id": "ugqmIOzA0zs",
-      "title": "🔴 Live Let's Contemplate the Quran 12/12/26 A. Basil Sukthaworn",
-      "date": "2026-12-12T18:50:46+00:00"
-    },
-    {
-      "id": "HNO0Z_v7TJg",
-      "title": "🔴 Live: The Origins of the Quranic Revelation 12/12/26 | Ustaz Mubarak Mahamadsoleh & Kru Imran M...",
-      "date": "2026-12-12T13:08:07+00:00"
-    },
-    {
-      "id": "MBicaW6AxJE",
-      "title": "clip03 Da'ees must have compassion",
-      "date": "2026-12-12T12:00:08+00:00"
-    },
-    {
-      "id": "egN13kIblXI",
-      "title": "🔴 Live: Etiquette from the Heavens 12/11/26 [Buddhist Era 2569] - Ajarn Ya'far Ruenpitak",
-      "date": "2026-12-12T02:40:24+00:00"
-    },
-    {
-      "id": "pCF2c0md2dU",
-      "title": "🔴 Live Here Annas for Annas 12/11/26",
-      "date": "2026-12-11T23:03:07+00:00"
-    },
-    {
-      "id": "eGktSV37J70",
-      "title": "🔴 Live: Radiance of Knowledge 11/12/26, Ustadh Bukhari Hemheem and Ustadh Hadis Bunmalert",
-      "date": "2026-12-11T20:28:59+00:00"
-    },
-    {
-      "id": "1wg8jcOpBbU",
-      "title": "🔴 Live Now: Annas for Annas 11/12/2026",
-      "date": "2026-12-11T16:09:59+00:00"
-    },
-    {
-      "id": "bOb9SYzfa0E",
-      "title": "Don't Give Up When Caring for Sick Parents",
-      "date": "2026-12-11T12:00:02+00:00"
     }
   ]
 }
