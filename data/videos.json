@@ -1,16 +1,31 @@
 {
-  "updatedAt": "2026-12-16T12:02:25.215744+00:00",
+  "updatedAt": "2026-12-17T06:50:58.499816+00:00",
   "note": "อัปเดตอัตโนมัติโดย GitHub Actions",
   "videos": [
     {
-      "id": "w-l_whlFPFM",
-      "title": "clip07 Spreading the Sunnah with Good Manners",
-      "date": "2026-12-16T12:00:05+00:00"
+      "id": "h9vAzoNxT9o",
+      "title": "🔴 Live ซุนนะห์น่ารู้  17.12.69 อ.หะดีส บุญมาเลิศ",
+      "date": "2026-12-17T05:33:29+00:00"
+    },
+    {
+      "id": "JaJE_hxlTLo",
+      "title": "🔴 Live โลกชรา 17.12.69  อ.บุคอรี  เหมฮีม",
+      "date": "2026-12-17T01:05:50+00:00"
+    },
+    {
+      "id": "4BUdgguyS3w",
+      "title": "🔴 Live สัจธรรม 17.12.69 อ.อาบีดีน ฮัดซัน ครูฟิรดาวซฺ กาเซ็ม",
+      "date": "2026-12-16T23:25:43+00:00"
     },
     {
       "id": "NZjtiHz1EoE",
       "title": "🔴Live หนึ่งอักษรสิบความดี 17.12.69  อ.ฮาริษ  มังเดชะ",
       "date": "2026-12-16T05:29:47+00:00"
+    },
+    {
+      "id": "w-l_whlFPFM",
+      "title": "clip07 Spreading the Sunnah with Good Manners",
+      "date": "2026-12-16T12:00:05+00:00"
     },
     {
       "id": "vVevy9PCEIo",
@@ -19,7 +34,7 @@
     },
     {
       "id": "EdFfQEIbG7Y",
-      "title": "🔴 Live fisara 15.12.69",
+      "title": "🔴 Live Fiqh 12/15/26",
       "date": "2026-12-16T00:22:02+00:00"
     },
     {
@@ -61,21 +76,6 @@
       "id": "mjlzG3bC99g",
       "title": "🔴 Live: One Hadith a Day 12/14/2026 - Ustaz Bukhari Hemheem",
       "date": "2026-12-14T18:49:23+00:00"
-    },
-    {
-      "id": "zK4N3QKu3Dg",
-      "title": "🔴 Live: A Hadith A Day 12/14/26 [2026] - Ustaz Bukhari Hemheem",
-      "date": "2026-12-14T14:28:01+00:00"
-    },
-    {
-      "id": "PEHIUeHhuCM",
-      "title": "clip05 Kindness Begins at Home",
-      "date": "2026-12-14T12:00:37+00:00"
-    },
-    {
-      "id": "4HYI9ij_yv0",
-      "title": "Why Do We Still Need to Study Tawhid?",
-      "date": "2026-12-14T11:00:23+00:00"
     }
   ]
 }
