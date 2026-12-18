@@ -1,26 +1,51 @@
 {
-  "updatedAt": "2026-12-17T06:50:58.499816+00:00",
+  "updatedAt": "2026-12-18T06:10:57.693090+00:00",
   "note": "อัปเดตอัตโนมัติโดย GitHub Actions",
   "videos": [
     {
+      "id": "NUAv4iLEGn0",
+      "title": "🔴 Live: An-Nas for An-Nas 12/17/26",
+      "date": "2026-12-18T02:25:16+00:00"
+    },
+    {
+      "id": "rl06Qj-fcz8",
+      "title": "🔴 Live ที่นี่อันนาสเพื่ออันนาส  18.12.69",
+      "date": "2026-12-18T00:40:52+00:00"
+    },
+    {
+      "id": "QaL76xKV3lU",
+      "title": "🔴 Live ที่นี่อันนาสเพื่ออันนาส  17.12.69",
+      "date": "2026-12-18T00:12:20+00:00"
+    },
+    {
+      "id": "tREf46hdk-o",
+      "title": "🔴 Live ที่นี่อันนาสเพื่ออันนาส  18.12.69",
+      "date": "2026-12-17T14:19:32+00:00"
+    },
+    {
       "id": "h9vAzoNxT9o",
       "title": "🔴 Live ซุนนะห์น่ารู้  17.12.69 อ.หะดีส บุญมาเลิศ",
-      "date": "2026-12-17T05:33:29+00:00"
+      "date": "2026-12-17T21:27:27+00:00"
     },
     {
       "id": "JaJE_hxlTLo",
-      "title": "🔴 Live โลกชรา 17.12.69  อ.บุคอรี  เหมฮีม",
-      "date": "2026-12-17T01:05:50+00:00"
+      "title": "🔴 Live The Aging World 12/17/26 - Ustadh Bukhari Hemheem",
+      "date": "2026-12-17T20:29:05+00:00"
     },
     {
       "id": "4BUdgguyS3w",
-      "title": "🔴 Live สัจธรรม 17.12.69 อ.อาบีดีน ฮัดซัน ครูฟิรดาวซฺ กาเซ็ม",
-      "date": "2026-12-16T23:25:43+00:00"
+      "title": "🔴 Live: The Truth 12/17/2026 - Ajarn Abideen Hassan & Kru Firdaus Kasem",
+      "date": "2026-12-17T13:32:27+00:00"
     },
     {
-      "id": "NZjtiHz1EoE",
-      "title": "🔴Live หนึ่งอักษรสิบความดี 17.12.69  อ.ฮาริษ  มังเดชะ",
-      "date": "2026-12-16T05:29:47+00:00"
+      "id": "-BMZ8y2ySkc",
+      "title": "What Does It Mean to Bear Witness That Muhammad Is the Messenger of Allah?",
+      "date": "2026-12-17T12:00:26+00:00"
+    },
+    {
+      "id": "1rSUq_y_OEo",
+      "title": "The Three Types of Tawhid in Al-Fatiha",
+      "date": "2026-12-17T11:00:26+00:00"
     },
     {
       "id": "w-l_whlFPFM",
@@ -51,31 +76,6 @@
       "id": "PTCwpxlX5pw",
       "title": "Hunafa: Humans Are Born with Tawhid",
       "date": "2026-12-15T12:00:34+00:00"
-    },
-    {
-      "id": "UII6sx90eVM",
-      "title": "clip06 Mercy to the Worlds",
-      "date": "2026-12-15T12:00:23+00:00"
-    },
-    {
-      "id": "Vi0KX6-nJCE",
-      "title": "Keep Studying Tawhid Until You Die",
-      "date": "2026-12-15T11:00:13+00:00"
-    },
-    {
-      "id": "vI8GVMs7mWs",
-      "title": "🔴Live: One Letter, Ten Good Deeds, 12/15/26, Ajarn Harit Mangdecha",
-      "date": "2026-12-15T02:50:08+00:00"
-    },
-    {
-      "id": "bT0uJhrS3KY",
-      "title": "🔴 Live: Hadith of the Day, 12/14/2026, Instructor Bukhari Hemheem",
-      "date": "2026-12-14T18:54:45+00:00"
-    },
-    {
-      "id": "mjlzG3bC99g",
-      "title": "🔴 Live: One Hadith a Day 12/14/2026 - Ustaz Bukhari Hemheem",
-      "date": "2026-12-14T18:49:23+00:00"
     }
   ]
 }
